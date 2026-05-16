@@ -1,0 +1,17 @@
+# ビルド成果物
+target/
+
+# エディタ設定（個人の設定は共有しない）
+.vscode/
+.idea/
+*.iml
+
+# OS が自動生成するファイル
+.DS_Store
+Thumbs.db
+
+# ローカル環境設定（機密情報を書く可能性があるため）
+application-local.yml
+application-local.properties
+*.env
+.env

@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: spring-boot-idempotency-key
+
+server:
+  port: 8080
+
+# 冪等性キーの有効期限（時間単位）
+idempotency:
+  ttl-hours: 24
+
+logging:
+  level:
+    com.example.idempotency: DEBUG
